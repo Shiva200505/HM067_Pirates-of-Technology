@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
             .split(/\s+/)
             .filter((word: string) => word.length > 4);
 
-        const uniqueWords = [...new Set(words)];
+        const uniqueWords = Array.from(new Set(words));
 
         const contentHashtags = uniqueWords
             .slice(0, 5)
