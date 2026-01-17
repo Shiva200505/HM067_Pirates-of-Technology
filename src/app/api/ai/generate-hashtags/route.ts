@@ -11,7 +11,8 @@ const GROQ_MODEL = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
 // Hashtag Generation Endpoint with Groq
 export async function POST(req: NextRequest) {
     try {
-        const { content, platform } = await req.json();
+        const body = await req.json();
+        const { content, platform } = body;
 
         if (!content) {
             return NextResponse.json({ error: 'Content required' }, { status: 400 });
@@ -24,7 +25,7 @@ export async function POST(req: NextRequest) {
                     messages: [
                         {
                             role: 'system',
-                            content: `You are a social media expert specializing in ${platform}. Generate 8-10 relevant, trending hashtags for the given content. Return ONLY the hashtags separated by spaces, starting with #. Focus on: 1) Content-specific tags, 2) Platform trending tags, 3) Industry/niche tags. Make them engaging and likely to increase reach.`
+                            content: `You are a social media expert specializing in ${platform || 'social media'}. Generate 8-10 relevant, trending hashtags for the given content. Return ONLY the hashtags separated by spaces, starting with #. Focus on: 1) Content-specific tags, 2) Platform trending tags, 3) Industry/niche tags. Make them engaging and likely to increase reach.`
                         },
                         {
                             role: 'user',
@@ -44,7 +45,7 @@ export async function POST(req: NextRequest) {
                 if (aiHashtags.length > 0) {
                     return NextResponse.json({
                         hashtags: aiHashtags.slice(0, 10),
-                        powered_by: 'Groq'
+                        powered_by: 'Groq AI'
                     });
                 }
 
@@ -60,7 +61,7 @@ export async function POST(req: NextRequest) {
             .split(/\s+/)
             .filter((word: string) => word.length > 4);
 
-        const uniqueWords = Array.from(new Set(words));
+        const uniqueWords = Array.from(new Set(words)) as string[];
 
         const contentHashtags = uniqueWords
             .slice(0, 5)
@@ -78,22 +79,25 @@ export async function POST(req: NextRequest) {
             '#Branding', '#Business', '#Entrepreneur', '#Success', '#Growth'
         ];
 
-        const trending = trendingByPlatform[platform] || trendingByPlatform['Instagram'];
+        const trending = trendingByPlatform[platform as string] || trendingByPlatform['Instagram'];
         const allHashtags = [
             ...contentHashtags,
             ...trending.slice(0, 3),
             ...industryHashtags.slice(0, 2)
         ];
 
-        const uniqueHashtags = [...new Set(allHashtags)].slice(0, 10);
+        const uniqueHashtags = Array.from(new Set(allHashtags)).slice(0, 10);
 
         return NextResponse.json({
             hashtags: uniqueHashtags,
-            powered_by: 'Fallback'
+            powered_by: 'Basic Generation'
         });
 
     } catch (error: any) {
         console.error('Error in generate-hashtags:', error);
-        return NextResponse.json({ error: error.message }, { status: 500 });
+        return NextResponse.json({
+            error: error.message || 'Failed to generate hashtags'
+        }, { status: 500 });
     }
 }
+
