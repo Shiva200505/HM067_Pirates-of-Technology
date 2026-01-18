@@ -42,16 +42,20 @@ Here are some screenshots showcasing the MarketMind platform:
 ![Dashboard][(https://via.placeholder.com/800x400/6366f1/ffffff?text=MarketMind+Dashboard)](https://hm-067-hack-matrix-wybk.vercel.app/dashboard)  
 
 **🔹 AI Content Generator**  
-![AI Generator](https://via.placeholder.com/800x400/8b5cf6/ffffff?text=AI+Content+Generator)  
+![AI Generator]<img width="2561" height="2350" alt="image" src="https://github.com/user-attachments/assets/05790318-c494-41fa-8e45-626a75c2dedd" />
+ 
 
 **🔹 Campaign Management**  
-![Campaigns](https://via.placeholder.com/800x400/ec4899/ffffff?text=Campaign+Management)  
+![Campaigns]<img width="2561" height="1437" alt="image" src="https://github.com/user-attachments/assets/9337b764-cb63-4934-99db-cca1e95c44da" />
+  
 
 **🔹 Advanced Content Editor**  
-![Content Editor](https://via.placeholder.com/800x400/3b82f6/ffffff?text=Content+Editor)  
+![Content Editor]<img width="2561" height="2606" alt="image" src="https://github.com/user-attachments/assets/12e0320a-11a8-48ef-aaea-7c5d31e89b89" />
+
 
 **🔹 Asset Library**  
-![Assets](https://via.placeholder.com/800x400/10b981/ffffff?text=Asset+Library)  
+![Assets]<img width="2561" height="2582" alt="image" src="https://github.com/user-attachments/assets/0f000e10-8d7d-414f-911b-49ed0dcda642" />
+  
 
 ---
 
@@ -186,21 +190,21 @@ If you have any questions, feedback, or issues, feel free to reach out to us.
 
 **Team HM067 - PCCOE**
 
-**Shiva Sawant**  
+**Shivam Sawant**  
 📧 shivamsawant9754@gmail.com  
 🔗 [GitHub](https://github.com/Shiva200505)  
 
-**[Team Member 2]**  
-📧 member2@example.com  
-🔗 [GitHub](#)  
+**[Rhushikesh Godase]**  
+📧 godaserushikesh07@gmail.com  
+🔗 [GitHub](https://github.com/Aeagon07)  
 
-**[Team Member 3]**  
-📧 member3@example.com  
-🔗 [GitHub](#)  
+**[Yash Chhabdiya]**  
+📧 chhabdiyayash03@gmail.com  
+🔗 [GitHub](https://github.com/yash-chhabdiya)  
 
-**[Team Member 4]**  
-📧 member4@example.com  
-🔗 [GitHub](#)  
+**[Vishwajeet Barade]**  
+📧 baradevishwajeet15@gmail.com  
+🔗 [GitHub](https://github.com/vishwajeet-barade)  
 
 ---
 
