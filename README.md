@@ -179,7 +179,6 @@ Here are some screenshots showcasing the MarketMind platform:
                            │  └──────────────────────┘  │
                            └─────────────────────────────┘
 ```
-
 **Role-Based Access Control:**
 - **Marketer** → Full access (Create campaigns, manage team, all features)
 - **Creator** → Content focus (Create content, upload assets, use AI)
