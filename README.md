@@ -39,7 +39,7 @@ MarketMind is a comprehensive web-based marketing automation platform designed t
 Here are some screenshots showcasing the MarketMind platform:  
 
 **🔹 Dashboard**  
-![Dashboard](https://via.placeholder.com/800x400/6366f1/ffffff?text=MarketMind+Dashboard)  
+![Dashboard][(https://via.placeholder.com/800x400/6366f1/ffffff?text=MarketMind+Dashboard)](https://hm-067-hack-matrix-wybk.vercel.app/dashboard)  
 
 **🔹 AI Content Generator**  
 ![AI Generator](https://via.placeholder.com/800x400/8b5cf6/ffffff?text=AI+Content+Generator)  
