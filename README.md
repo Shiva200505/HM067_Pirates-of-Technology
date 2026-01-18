@@ -66,7 +66,7 @@ Here are some screenshots showcasing the MarketMind platform:
 ---
 
 ## **🎥 Demo Video**  
-📽️ **[Watch the Demo](#)** *(Add your video link)*
+📽️ **[[Watch the Demo]](https://drive.google.com/drive/folders/1N1QqIeNR4E4QSMZKhgwAaqxE1TK8Y-yy?usp=drive_link)(#)** *(Add your video link)*
 
 ---
 
