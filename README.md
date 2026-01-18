@@ -39,22 +39,23 @@ MarketMind is a comprehensive web-based marketing automation platform designed t
 Here are some screenshots showcasing the MarketMind platform:  
 
 **🔹 Dashboard**  
-![Dashboard][(https://via.placeholder.com/800x400/6366f1/ffffff?text=MarketMind+Dashboard)](https://hm-067-hack-matrix-wybk.vercel.app/dashboard)  
+<img width="2561" height="2048" alt="image" src="https://github.com/user-attachments/assets/8984d5d5-988b-4b73-95fe-81049e5aea32" />
+  
 
 **🔹 AI Content Generator**  
-![AI Generator]<img width="2561" height="2350" alt="image" src="https://github.com/user-attachments/assets/05790318-c494-41fa-8e45-626a75c2dedd" />
+<img width="2561" height="2350" alt="image" src="https://github.com/user-attachments/assets/05790318-c494-41fa-8e45-626a75c2dedd" />
  
 
 **🔹 Campaign Management**  
-![Campaigns]<img width="2561" height="1437" alt="image" src="https://github.com/user-attachments/assets/9337b764-cb63-4934-99db-cca1e95c44da" />
+<img width="2561" height="1437" alt="image" src="https://github.com/user-attachments/assets/9337b764-cb63-4934-99db-cca1e95c44da" />
   
 
 **🔹 Advanced Content Editor**  
-![Content Editor]<img width="2561" height="2606" alt="image" src="https://github.com/user-attachments/assets/12e0320a-11a8-48ef-aaea-7c5d31e89b89" />
+<img width="2561" height="2606" alt="image" src="https://github.com/user-attachments/assets/12e0320a-11a8-48ef-aaea-7c5d31e89b89" />
 
 
 **🔹 Asset Library**  
-![Assets]<img width="2561" height="2582" alt="image" src="https://github.com/user-attachments/assets/0f000e10-8d7d-414f-911b-49ed0dcda642" />
+<img width="2561" height="2582" alt="image" src="https://github.com/user-attachments/assets/0f000e10-8d7d-414f-911b-49ed0dcda642" />
   
 
 ---
