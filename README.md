@@ -61,12 +61,12 @@ Here are some screenshots showcasing the MarketMind platform:
 ---
 
 ## **🌍 Deployed URL**  
-🔗 **[Access the Live Platform](https://hm-067-hack-matrix-wybk.vercel.app/)** *(Deploy to get your URL)*
+🔗 **[Access the Live Platform](https://hm-067-hack-matrix-wybk.vercel.app/)** 
 
 ---
 
 ## **🎥 Demo Video**  
-📽️ **[[Watch the Demo]](https://drive.google.com/drive/folders/1N1QqIeNR4E4QSMZKhgwAaqxE1TK8Y-yy?usp=drive_link)(#)** *(Add your video link)*
+📽️ **[[Watch the Demo]](https://drive.google.com/drive/folders/1N1QqIeNR4E4QSMZKhgwAaqxE1TK8Y-yy?usp=drive_link)(#)** 
 
 ---
 
