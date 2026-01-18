@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
 import { Save, Users as UsersIcon, ArrowLeft, Loader2, CheckCircle, Eye, Edit3 } from 'lucide-react';
@@ -21,7 +21,7 @@ import EmojiPicker from '@/components/editor/EmojiPicker';
 import EngagementPredictor from '@/components/editor/EngagementPredictor';
 import ReadabilityScore from '@/components/editor/ReadabilityScore';
 
-export default function CollaborativeEditorPage() {
+function CollaborativeEditor() {
     const router = useRouter();
     const searchParams = useSearchParams();
     const contentId = searchParams.get('id');
@@ -786,5 +786,18 @@ export default function CollaborativeEditorPage() {
                 )}
             </main>
         </div>
+    );
+}
+
+// Wrap in Suspense to handle useSearchParams
+export default function CollaborativeEditorPage() {
+    return (
+        <Suspense fallback={
+            <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+                <Loader2 className="w-8 h-8 text-purple-600 animate-spin" />
+            </div>
+        }>
+            <CollaborativeEditor />
+        </Suspense>
     );
 }

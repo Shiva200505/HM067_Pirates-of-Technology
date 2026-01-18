@@ -34,9 +34,15 @@ export default function HashtagGenerator({ content, platform, onInsertHashtags }
                 setHashtags(data.hashtags);
             } else {
                 // Fallback: Generate basic hashtags from content
-                const words = content.toLowerCase().match(/\b\w{4,}\b/g) || [];
-                const uniqueWords = [...new Set(words)].slice(0, 5);
-                const generated = uniqueWords.map(word => `#${word.charAt(0).toUpperCase() + word.slice(1)}`);
+                const words = content.toLowerCase()
+                    .replace(/[^\w\s]/g, '')
+                    .split(/\s+/)
+                    .filter((word: string) => word.length > 3);
+
+                const uniqueWords = Array.from(new Set(words)).slice(0, 5);
+                const generated = uniqueWords.map((word: string) =>
+                    `#${word.charAt(0).toUpperCase() + word.slice(1)}`
+                );
 
                 // Add platform-specific trending tags
                 const trending = {
@@ -46,7 +52,7 @@ export default function HashtagGenerator({ content, platform, onInsertHashtags }
                     'Facebook': ['#Community', '#Share', '#Connect']
                 };
 
-                setHashtags([...generated, ...(trending[platform as keyof typeof trending] || [])].slice(0, 10));
+                setHashtags(Array.from(new Set([...generated, ...(trending[platform as keyof typeof trending] || [])])).slice(0, 10));
             }
         } catch (error) {
             console.error('Hashtag generation error:', error);

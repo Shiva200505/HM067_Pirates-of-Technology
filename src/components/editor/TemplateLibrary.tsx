@@ -107,7 +107,8 @@ export default function TemplateLibrary({ onSelectTemplate }: TemplateLibraryPro
         setFilteredTemplates(filtered);
     }, [searchQuery, selectedCategory, templates]);
 
-    const categories = ['All', ...new Set(templates.map(t => t.category))];
+    // Get unique categories
+    const categories = ['All', ...Array.from(new Set(templates.map(t => t.category)))];
 
     const handleSelectTemplate = (template: Template) => {
         onSelectTemplate(template.template_text);
@@ -162,8 +163,8 @@ export default function TemplateLibrary({ onSelectTemplate }: TemplateLibraryPro
                                 key={category}
                                 onClick={() => setSelectedCategory(category)}
                                 className={`px-4 py-2 rounded-lg text-sm font-medium transition ${selectedCategory === category
-                                        ? 'bg-purple-600 text-white'
-                                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                                    ? 'bg-purple-600 text-white'
+                                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                                     }`}
                             >
                                 {category}

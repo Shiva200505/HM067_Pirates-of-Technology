@@ -58,8 +58,19 @@ export default function EngagementPredictor({ content, platform, hashtags = [] }
             tip: hashtagScore < 15 ? 'Add 3-7 relevant hashtags' : 'Great hashtag usage!'
         });
 
-        // Emoji score
-        const emojiCount = (content.match(/[\u{1F300}-\u{1F9FF}]/gu) || []).length;
+        // Emoji score - simple count-based detection
+        // Count common emoji characters
+        let emojiCount = 0;
+        for (let i = 0; i < content.length; i++) {
+            const code = content.charCodeAt(i);
+            // Check for emoji ranges (simplified)
+            if ((code >= 0x1F600 && code <= 0x1F64F) || // Emoticons
+                (code >= 0x1F300 && code <= 0x1F5FF) || // Misc Symbols
+                (code >= 0x1F680 && code <= 0x1F6FF) || // Transport
+                (code >= 0x2600 && code <= 0x26FF)) {   // Misc symbols
+                emojiCount++;
+            }
+        }
         const emojiScore = emojiCount >= 1 && emojiCount <= 5 ? 15 :
             emojiCount > 0 ? 8 : 0;
         totalScore += emojiScore;
