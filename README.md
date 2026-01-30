@@ -25,7 +25,7 @@ MarketMind is a comprehensive web-based marketing automation platform designed t
 ✔ **Campaign Management** - Create, organize, and track marketing campaigns by platform  
 ✔ **Advanced Content Editor** - Rich text formatting with auto-save and live preview  
 ✔ **Asset Library** - Upload, manage, and organize marketing assets with Supabase Storage  
-✔ **Hashtag Generator** - AI-powered hashtag suggestions for maximum reach  
+✔ **Social MediaTags Generator** - AI-powered hashtag suggestions for maximum reach  
 ✔ **Engagement Predictor** - AI-based scoring to predict content performance  
 ✔ **Role-Based Access Control** - Marketer, Creator, and Editor roles with specific permissions  
 ✔ **Content Calendar** - Visual scheduling for multi-platform posts  
