@@ -72,8 +72,8 @@ Here are some screenshots showcasing the MarketMind platform:
 
 ## **🛠️ Tech Stack & APIs Used**  
 
-- **Frontend:** Next.js 14 (React), TypeScript, Tailwind CSS  
-- **Backend:** Next.js API Routes, Supabase  
+- **Frontend:** Next.js 14 (React), Tailwind CSS  
+- **Backend:** Next.js API Routes, TypeScript, Supabase  
 - **Database:** Supabase (PostgreSQL)  
 - **Authentication:** Supabase Auth  
 - **Storage:** Supabase Storage  
